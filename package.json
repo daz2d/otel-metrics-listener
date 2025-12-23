@@ -1,0 +1,42 @@
+{
+  "name": "otel-metrics-listener",
+  "version": "1.0.0",
+  "description": "A real-time OpenTelemetry metrics listener with filtering and logging capabilities",
+  "main": "receiver.js",
+  "scripts": {
+    "start": "node receiver.js",
+    "receiver": "node receiver.js",
+    "listener": "node listener.js",
+    "demo": "node examples/demo-service.js"
+  },
+  "keywords": [
+    "opentelemetry",
+    "otel",
+    "metrics",
+    "monitoring",
+    "observability",
+    "otlp"
+  ],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "dependencies": {
+    "@opentelemetry/api": "^1.9.0",
+    "@opentelemetry/exporter-metrics-otlp-http": "^0.208.0",
+    "@opentelemetry/resources": "^2.2.0",
+    "@opentelemetry/sdk-metrics": "^2.2.0",
+    "@opentelemetry/semantic-conventions": "^1.38.0",
+    "chalk": "^4.1.2",
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "@opentelemetry/exporter-metrics-otlp-grpc": "^0.208.0"
+  }
+}
